@@ -1,0 +1,245 @@
+{
+  "project": "substation_corridor_risk_v2",
+  "dxf_file": "output/substation_v2_layout.dxf",
+  "spacing_x_m": 24.0,
+  "row_gap_y_m": 34.0,
+  "yard_dimensions_m": {
+    "width": 160.0,
+    "depth": 110.0
+  },
+  "corridor_dimensions_m": {
+    "length": 80.0,
+    "width": 36.0,
+    "y0": 37.0
+  },
+  "bay_count": 6,
+  "total_rated_mva": 255.0,
+  "total_peak_mw": 190.5,
+  "total_trench_length_m": 168.0,
+  "min_pad_edge_gap_m": 14.0,
+  "clearance_overlap_count": 0,
+  "clearance_overlaps": [],
+  "bays": [
+    {
+      "bay_id": "TX-01",
+      "section": "SEC-A",
+      "col": 0,
+      "row": 0,
+      "w": 10.0,
+      "d": 12.0,
+      "mva": 40.0,
+      "mw": 31.0,
+      "clr": 5.5,
+      "feeder": "FDR-01",
+      "x0": 24.0,
+      "y0": 22.0,
+      "x1": 34.0,
+      "y1": 34.0,
+      "cx": 29.0,
+      "cy": 28.0,
+      "trench_spur_m": 17.0,
+      "clearance_envelope": {
+        "x0": 18.5,
+        "y0": 16.5,
+        "x1": 39.5,
+        "y1": 39.5
+      }
+    },
+    {
+      "bay_id": "TX-02",
+      "section": "SEC-A",
+      "col": 1,
+      "row": 0,
+      "w": 10.0,
+      "d": 12.0,
+      "mva": 40.0,
+      "mw": 30.5,
+      "clr": 5.5,
+      "feeder": "FDR-02",
+      "x0": 48.0,
+      "y0": 22.0,
+      "x1": 58.0,
+      "y1": 34.0,
+      "cx": 53.0,
+      "cy": 28.0,
+      "trench_spur_m": 17.0,
+      "clearance_envelope": {
+        "x0": 42.5,
+        "y0": 16.5,
+        "x1": 63.5,
+        "y1": 39.5
+      }
+    },
+    {
+      "bay_id": "TX-03",
+      "section": "SEC-A",
+      "col": 2,
+      "row": 0,
+      "w": 10.0,
+      "d": 12.0,
+      "mva": 45.0,
+      "mw": 34.0,
+      "clr": 5.5,
+      "feeder": "FDR-03",
+      "x0": 72.0,
+      "y0": 22.0,
+      "x1": 82.0,
+      "y1": 34.0,
+      "cx": 77.0,
+      "cy": 28.0,
+      "trench_spur_m": 17.0,
+      "clearance_envelope": {
+        "x0": 66.5,
+        "y0": 16.5,
+        "x1": 87.5,
+        "y1": 39.5
+      }
+    },
+    {
+      "bay_id": "TX-04",
+      "section": "SEC-B",
+      "col": 0,
+      "row": 1,
+      "w": 10.0,
+      "d": 12.0,
+      "mva": 40.0,
+      "mw": 29.5,
+      "clr": 5.5,
+      "feeder": "FDR-04",
+      "x0": 24.0,
+      "y0": 56.0,
+      "x1": 34.0,
+      "y1": 68.0,
+      "cx": 29.0,
+      "cy": 62.0,
+      "trench_spur_m": 17.0,
+      "clearance_envelope": {
+        "x0": 18.5,
+        "y0": 50.5,
+        "x1": 39.5,
+        "y1": 73.5
+      }
+    },
+    {
+      "bay_id": "TX-05",
+      "section": "SEC-B",
+      "col": 1,
+      "row": 1,
+      "w": 10.0,
+      "d": 12.0,
+      "mva": 45.0,
+      "mw": 33.5,
+      "clr": 5.5,
+      "feeder": "FDR-05",
+      "x0": 48.0,
+      "y0": 56.0,
+      "x1": 58.0,
+      "y1": 68.0,
+      "cx": 53.0,
+      "cy": 62.0,
+      "trench_spur_m": 17.0,
+      "clearance_envelope": {
+        "x0": 42.5,
+        "y0": 50.5,
+        "x1": 63.5,
+        "y1": 73.5
+      }
+    },
+    {
+      "bay_id": "TX-06",
+      "section": "SEC-B",
+      "col": 2,
+      "row": 1,
+      "w": 10.0,
+      "d": 12.0,
+      "mva": 45.0,
+      "mw": 32.0,
+      "clr": 5.5,
+      "feeder": "FDR-06",
+      "x0": 72.0,
+      "y0": 56.0,
+      "x1": 82.0,
+      "y1": 68.0,
+      "cx": 77.0,
+      "cy": 62.0,
+      "trench_spur_m": 17.0,
+      "clearance_envelope": {
+        "x0": 66.5,
+        "y0": 50.5,
+        "x1": 87.5,
+        "y1": 73.5
+      }
+    }
+  ],
+  "trenches": [
+    {
+      "trench_id": "TR-MAIN",
+      "kind": "MAIN_SPINE",
+      "x0": 18.0,
+      "y0": 45.0,
+      "x1": 84.0,
+      "y1": 45.0,
+      "length_m": 66.0
+    },
+    {
+      "trench_id": "TR-TX-01",
+      "kind": "BAY_SPUR",
+      "bay_id": "TX-01",
+      "x0": 29.0,
+      "y0": 28.0,
+      "x1": 29.0,
+      "y1": 45.0,
+      "length_m": 17.0
+    },
+    {
+      "trench_id": "TR-TX-02",
+      "kind": "BAY_SPUR",
+      "bay_id": "TX-02",
+      "x0": 53.0,
+      "y0": 28.0,
+      "x1": 53.0,
+      "y1": 45.0,
+      "length_m": 17.0
+    },
+    {
+      "trench_id": "TR-TX-03",
+      "kind": "BAY_SPUR",
+      "bay_id": "TX-03",
+      "x0": 77.0,
+      "y0": 28.0,
+      "x1": 77.0,
+      "y1": 45.0,
+      "length_m": 17.0
+    },
+    {
+      "trench_id": "TR-TX-04",
+      "kind": "BAY_SPUR",
+      "bay_id": "TX-04",
+      "x0": 29.0,
+      "y0": 62.0,
+      "x1": 29.0,
+      "y1": 45.0,
+      "length_m": 17.0
+    },
+    {
+      "trench_id": "TR-TX-05",
+      "kind": "BAY_SPUR",
+      "bay_id": "TX-05",
+      "x0": 53.0,
+      "y0": 62.0,
+      "x1": 53.0,
+      "y1": 45.0,
+      "length_m": 17.0
+    },
+    {
+      "trench_id": "TR-TX-06",
+      "kind": "BAY_SPUR",
+      "bay_id": "TX-06",
+      "x0": 77.0,
+      "y0": 62.0,
+      "x1": 77.0,
+      "y1": 45.0,
+      "length_m": 17.0
+    }
+  ]
+}

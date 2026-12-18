@@ -1,0 +1,16 @@
+﻿# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & build artifacts
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Office temporary lock files & OS clutter
+~$*
+.DS_Store
+Thumbs.db

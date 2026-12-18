@@ -1,0 +1,376 @@
+{
+  "source_cad": "output/substation_v2_layout.dxf",
+  "routed_dxf": "output/substation_v2_routed.dxf",
+  "overload_threshold_pct": 95.0,
+  "feeder_count": 6,
+  "total_feeder_capacity_mw": 222.0,
+  "total_normal_load_mw": 190.5,
+  "avg_normal_utilization_pct": 85.77,
+  "normal_overload_count": 0,
+  "worst_n1_utilization_pct": 107.68,
+  "n1_violation_case_count": 6,
+  "feeders": [
+    {
+      "feeder_id": "FDR-01",
+      "bay_id": "TX-01",
+      "section": "SEC-A",
+      "capacity_mw": 36.0,
+      "normal_load_mw": 31.0,
+      "normal_utilization_pct": 86.11,
+      "overloaded_normal": false,
+      "exit_x": 34.0,
+      "exit_y": 28.0
+    },
+    {
+      "feeder_id": "FDR-02",
+      "bay_id": "TX-02",
+      "section": "SEC-A",
+      "capacity_mw": 36.0,
+      "normal_load_mw": 30.5,
+      "normal_utilization_pct": 84.72,
+      "overloaded_normal": false,
+      "exit_x": 58.0,
+      "exit_y": 28.0
+    },
+    {
+      "feeder_id": "FDR-03",
+      "bay_id": "TX-03",
+      "section": "SEC-A",
+      "capacity_mw": 38.0,
+      "normal_load_mw": 34.0,
+      "normal_utilization_pct": 89.47,
+      "overloaded_normal": false,
+      "exit_x": 82.0,
+      "exit_y": 28.0
+    },
+    {
+      "feeder_id": "FDR-04",
+      "bay_id": "TX-04",
+      "section": "SEC-B",
+      "capacity_mw": 36.0,
+      "normal_load_mw": 29.5,
+      "normal_utilization_pct": 81.94,
+      "overloaded_normal": false,
+      "exit_x": 34.0,
+      "exit_y": 62.0
+    },
+    {
+      "feeder_id": "FDR-05",
+      "bay_id": "TX-05",
+      "section": "SEC-B",
+      "capacity_mw": 38.0,
+      "normal_load_mw": 33.5,
+      "normal_utilization_pct": 88.16,
+      "overloaded_normal": false,
+      "exit_x": 58.0,
+      "exit_y": 62.0
+    },
+    {
+      "feeder_id": "FDR-06",
+      "bay_id": "TX-06",
+      "section": "SEC-B",
+      "capacity_mw": 38.0,
+      "normal_load_mw": 32.0,
+      "normal_utilization_pct": 84.21,
+      "overloaded_normal": false,
+      "exit_x": 82.0,
+      "exit_y": 62.0
+    }
+  ],
+  "n1_contingencies": [
+    {
+      "outage_feeder_id": "FDR-01",
+      "lost_load_mw": 31.0,
+      "max_post_utilization_pct": 106.13,
+      "overloaded_feeders": [
+        "FDR-02",
+        "FDR-03",
+        "FDR-04",
+        "FDR-05",
+        "FDR-06"
+      ],
+      "post_feeder_states": [
+        {
+          "feeder_id": "FDR-02",
+          "capacity_mw": 36.0,
+          "post_load_mw": 36.5,
+          "post_utilization_pct": 101.39,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-03",
+          "capacity_mw": 38.0,
+          "post_load_mw": 40.33,
+          "post_utilization_pct": 106.13,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-04",
+          "capacity_mw": 36.0,
+          "post_load_mw": 35.5,
+          "post_utilization_pct": 98.61,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-05",
+          "capacity_mw": 38.0,
+          "post_load_mw": 39.83,
+          "post_utilization_pct": 104.82,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-06",
+          "capacity_mw": 38.0,
+          "post_load_mw": 38.33,
+          "post_utilization_pct": 100.87,
+          "overloaded": true
+        }
+      ]
+    },
+    {
+      "outage_feeder_id": "FDR-02",
+      "lost_load_mw": 30.5,
+      "max_post_utilization_pct": 105.87,
+      "overloaded_feeders": [
+        "FDR-01",
+        "FDR-03",
+        "FDR-04",
+        "FDR-05",
+        "FDR-06"
+      ],
+      "post_feeder_states": [
+        {
+          "feeder_id": "FDR-01",
+          "capacity_mw": 36.0,
+          "post_load_mw": 36.9,
+          "post_utilization_pct": 102.5,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-03",
+          "capacity_mw": 38.0,
+          "post_load_mw": 40.23,
+          "post_utilization_pct": 105.87,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-04",
+          "capacity_mw": 36.0,
+          "post_load_mw": 35.4,
+          "post_utilization_pct": 98.33,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-05",
+          "capacity_mw": 38.0,
+          "post_load_mw": 39.73,
+          "post_utilization_pct": 104.55,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-06",
+          "capacity_mw": 38.0,
+          "post_load_mw": 38.23,
+          "post_utilization_pct": 100.61,
+          "overloaded": true
+        }
+      ]
+    },
+    {
+      "outage_feeder_id": "FDR-03",
+      "lost_load_mw": 34.0,
+      "max_post_utilization_pct": 106.63,
+      "overloaded_feeders": [
+        "FDR-01",
+        "FDR-02",
+        "FDR-04",
+        "FDR-05",
+        "FDR-06"
+      ],
+      "post_feeder_states": [
+        {
+          "feeder_id": "FDR-01",
+          "capacity_mw": 36.0,
+          "post_load_mw": 37.65,
+          "post_utilization_pct": 104.58,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-02",
+          "capacity_mw": 36.0,
+          "post_load_mw": 37.15,
+          "post_utilization_pct": 103.19,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-04",
+          "capacity_mw": 36.0,
+          "post_load_mw": 36.15,
+          "post_utilization_pct": 100.42,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-05",
+          "capacity_mw": 38.0,
+          "post_load_mw": 40.52,
+          "post_utilization_pct": 106.63,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-06",
+          "capacity_mw": 38.0,
+          "post_load_mw": 39.02,
+          "post_utilization_pct": 102.68,
+          "overloaded": true
+        }
+      ]
+    },
+    {
+      "outage_feeder_id": "FDR-04",
+      "lost_load_mw": 29.5,
+      "max_post_utilization_pct": 105.34,
+      "overloaded_feeders": [
+        "FDR-01",
+        "FDR-02",
+        "FDR-03",
+        "FDR-05",
+        "FDR-06"
+      ],
+      "post_feeder_states": [
+        {
+          "feeder_id": "FDR-01",
+          "capacity_mw": 36.0,
+          "post_load_mw": 36.71,
+          "post_utilization_pct": 101.97,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-02",
+          "capacity_mw": 36.0,
+          "post_load_mw": 36.21,
+          "post_utilization_pct": 100.58,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-03",
+          "capacity_mw": 38.0,
+          "post_load_mw": 40.03,
+          "post_utilization_pct": 105.34,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-05",
+          "capacity_mw": 38.0,
+          "post_load_mw": 39.53,
+          "post_utilization_pct": 104.03,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-06",
+          "capacity_mw": 38.0,
+          "post_load_mw": 38.03,
+          "post_utilization_pct": 100.08,
+          "overloaded": true
+        }
+      ]
+    },
+    {
+      "outage_feeder_id": "FDR-05",
+      "lost_load_mw": 33.5,
+      "max_post_utilization_pct": 107.68,
+      "overloaded_feeders": [
+        "FDR-01",
+        "FDR-02",
+        "FDR-03",
+        "FDR-04",
+        "FDR-06"
+      ],
+      "post_feeder_states": [
+        {
+          "feeder_id": "FDR-01",
+          "capacity_mw": 36.0,
+          "post_load_mw": 37.55,
+          "post_utilization_pct": 104.31,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-02",
+          "capacity_mw": 36.0,
+          "post_load_mw": 37.05,
+          "post_utilization_pct": 102.92,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-03",
+          "capacity_mw": 38.0,
+          "post_load_mw": 40.92,
+          "post_utilization_pct": 107.68,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-04",
+          "capacity_mw": 36.0,
+          "post_load_mw": 36.05,
+          "post_utilization_pct": 100.14,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-06",
+          "capacity_mw": 38.0,
+          "post_load_mw": 38.92,
+          "post_utilization_pct": 102.42,
+          "overloaded": true
+        }
+      ]
+    },
+    {
+      "outage_feeder_id": "FDR-06",
+      "lost_load_mw": 32.0,
+      "max_post_utilization_pct": 106.87,
+      "overloaded_feeders": [
+        "FDR-01",
+        "FDR-02",
+        "FDR-03",
+        "FDR-04",
+        "FDR-05"
+      ],
+      "post_feeder_states": [
+        {
+          "feeder_id": "FDR-01",
+          "capacity_mw": 36.0,
+          "post_load_mw": 37.26,
+          "post_utilization_pct": 103.5,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-02",
+          "capacity_mw": 36.0,
+          "post_load_mw": 36.76,
+          "post_utilization_pct": 102.11,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-03",
+          "capacity_mw": 38.0,
+          "post_load_mw": 40.61,
+          "post_utilization_pct": 106.87,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-04",
+          "capacity_mw": 36.0,
+          "post_load_mw": 35.76,
+          "post_utilization_pct": 99.33,
+          "overloaded": true
+        },
+        {
+          "feeder_id": "FDR-05",
+          "capacity_mw": 38.0,
+          "post_load_mw": 40.11,
+          "post_utilization_pct": 105.55,
+          "overloaded": true
+        }
+      ]
+    }
+  ]
+}

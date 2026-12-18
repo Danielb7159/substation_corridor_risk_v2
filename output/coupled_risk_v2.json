@@ -1,0 +1,38 @@
+{
+  "baseline": {
+    "multiplier": 1.10902,
+    "breakdown": {
+      "trench_factor": 1.0,
+      "overlap_penalty": 0.0,
+      "gap_penalty": 0.0,
+      "n1_penalty": 0.10902,
+      "combined_multiplier": 1.10902
+    },
+    "risk_metrics": {
+      "mean_kes": 6485906.82,
+      "var_95_kes": 7404190.46,
+      "cvar_95_kes": 7671370.3
+    },
+    "worst_n1_utilization_pct": 107.68,
+    "n1_violation_case_count": 6
+  },
+  "optimized": {
+    "multiplier": 1.003571,
+    "breakdown": {
+      "trench_factor": 1.003571,
+      "overlap_penalty": 0.0,
+      "gap_penalty": 0.0,
+      "n1_penalty": 0.0,
+      "combined_multiplier": 1.003571
+    },
+    "risk_metrics": {
+      "mean_kes": 5869207.04,
+      "var_95_kes": 6700177.48,
+      "cvar_95_kes": 6941953.04
+    },
+    "worst_n1_utilization_pct": 84.79,
+    "n1_violation_case_count": 0,
+    "optimized_dxf": "output/substation_v2_optimized.dxf"
+  },
+  "cvar_95_reduction_kes": 729417.26
+}
