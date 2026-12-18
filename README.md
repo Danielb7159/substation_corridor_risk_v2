@@ -1,14 +1,27 @@
-﻿# Substation Corridor Routing & N-1 Risk Model (`substation_corridor_risk_v2`)
+﻿# substation_corridor_risk_v2
+
+Risk assessment and scenario modeling workspace for evaluating substation corridor routing, exposure factors, and baseline sensitivity outputs.
 
 ## Overview
-CAD-first power engineering and risk modeling workflow evaluating substation layout, corridor routing and optimization, N-1 feeder fault contingencies, and coupled spatial-electrical Monte Carlo risk.
+- Status: Baseline v1.0.0 migrated to GitHub (Danielb7159)
+- Primary goal: Organize corridor risk inputs, reproducible analysis scripts, and summary outputs in one auditable structure.
 
-## Pipeline (`CAD -> Routing & N-1 Risk -> Workbook & Audit`)
-1. **Parametric CAD & Corridor Routing:** Generates baseline, routed, and optimized substation DXF layouts (`output/substation_v2_layout.dxf`, `output/substation_v2_routed.dxf`, `output/substation_v2_optimized.dxf`) alongside geometry specs (`output/cad_v2_geometry.json`, `output/cad_v2_optimized.json`).
-2. **N-1 Contingency & Coupled Risk Engine:** Evaluates feeder contingency impacts (`output/feeder_contingency_v2.json`), coupled corridor risk (`output/coupled_risk_v2.json`), and Monte Carlo risk trials (`output/mc_trials_v2.csv`).
-3. **Workbook, Dashboard & Audit:** Builds `output/Substation_CAD_Risk_Model_v2.xlsx` with dynamic formulas and an embedded risk dashboard (`output/substation_v2_risk_dashboard.png`), verified via automated audit checks (`FINAL STATUS: ALL CHECKS PASSED`).
+## Repository Structure
+- src/ - Scripts, models, or calculation logic
+- output/ - Generated tables, summaries, and charts
+- README.md - Project documentation
+- .gitignore - Excludes temporary files, local caches, and unwanted artifacts
 
-## Output Deliverables
-* `output/substation_v2_layout.dxf`, `output/substation_v2_routed.dxf` & `output/substation_v2_optimized.dxf`
-* `output/cad_v2_geometry.json`, `output/cad_v2_optimized.json`, `output/feeder_contingency_v2.json` & `output/coupled_risk_v2.json`
-* `output/mc_trials_v2.csv`, `output/Substation_CAD_Risk_Model_v2.xlsx` & `output/substation_v2_risk_dashboard.png`
+## Key Inputs & Assumptions
+- Corridor segments, hazard/exposure indicators, and weighting assumptions.
+- Scenario definitions (baseline, conservative, stress-test).
+
+## How to Run / Inspect
+1. Open the project in Windows PowerShell and run git status.
+2. Run scripts inside src/ and review generated deliverables in output/.
+
+## Updating This Repo
+git status
+git add .
+git commit -m "Update substation_corridor_risk_v2 methodology and outputs"
+git push
